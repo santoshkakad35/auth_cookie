@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+venv*/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environment
+/venv/
+/ENV/
+/env/
+
+# Django
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+*.sqlite3
+
+# Drf-yasg generated files, coverage, migrations caches
+.coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# IDEs / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
